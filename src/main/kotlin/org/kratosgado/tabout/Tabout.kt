@@ -11,7 +11,7 @@ import com.intellij.openapi.editor.actionSystem.EditorActionManager
 import org.apache.commons.lang3.mutable.MutableInt
 
 class Tabout : AnAction() {
-  private val targets = charArrayOf(')', '}', ']', '(', '[', '{', '"', '\'', '<', '>')
+  private val targets = charArrayOf(')', '}', ']', '(', '[', '{', '"', '\'', '<', '>', ';')
 
   override fun actionPerformed(e: AnActionEvent) {
 //        println("Tab triggered")
